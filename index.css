@@ -1,0 +1,82 @@
+html,body{
+    margin: 0;
+    height: 100%;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 10pt;
+    background: #eaf1f9;
+}
+:focus{
+    outline: none;
+}
+section{
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+section .panel{
+    width: 400px;
+    height: 450px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0, 10px 20px #ccc;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+section .panel h1{
+    text-align: center;
+    color: dodgerblue;
+}
+section .panel p{
+    text-align: center;
+    color: gray;
+    margin-top: 2px;
+    margin-bottom: 20px;
+
+}
+section .panel legend{
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-size: 12pt;
+}
+section .panel input{
+    height: 35px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    text-align: center;
+}
+section .panel button{
+    border: none;
+    height: 35px;
+    border-radius: 4px;
+    background: dodgerblue;
+    color: white;
+    margin-top: 15px;
+}
+section .panel button:hover{
+    cursor: pointer;
+    background: blue;
+}
+section .panel h2{
+    text-align: center;
+    margin-top: 30px;
+}
+section .panel .result{
+    color: green;
+    display: flex;
+    flex-direction: column;
+}
+section .panel .result.error{
+    color: red;   
+}
+section .panel .result label{
+    font-size:  24pt;
+    font-weight: 600;
+    text-align: center
+}
+section .panel .result p{
+    display: none;
+    color: red;
+
+}
